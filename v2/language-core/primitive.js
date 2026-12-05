@@ -39,4 +39,7 @@ console.log({ id: 1 } === { id: 1 }); // False (different memory references)
 // You can still call methods (BTS, JS temporarily wraps the Primitive in an object
 // (string or number, but null and undefined don't have wrapper objects), runs the method and immediately discards the wrapper).
 
+// Formally, these methods work via temporary objects,
+// but JavaScript engines are well tuned to optimize that internally, so they are not expensive to call.
+
 console.log("hello".toUpperCase());
